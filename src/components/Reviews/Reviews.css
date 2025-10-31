@@ -1,0 +1,158 @@
+.Reviews{
+    margin: 80px auto;
+    padding: 0 80px;
+    position: relative;
+}
+.next-btn, .back-btn{
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    padding: 15px;
+    width: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    background: #23773c;
+}
+.back-btn{
+    right: auto;
+    left: 0;
+}
+.slider{
+    overflow: hidden;
+}
+.slider ul{
+    display: flex;
+    width: 200%;
+    overflow-x: hidden;
+    transition: 0.5s;
+ 
+}
+.slider ul li{
+    list-style: none;
+    width: 50%;
+    padding: 20px;
+}
+.slide{
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+    padding: 40px;
+    border-radius: 10px;
+    color: #676767;
+    line-height: 1.4;
+}
+.slide img{
+    width: 65px;
+    border-radius: 50%;
+    margin-right: 10px;
+    border: 4px solid #23773c;
+}
+.user-info{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+.user-info h3{
+    color: #23773c;
+}
+@media (max-width: 1024px) {
+  .Reviews {
+    padding: 0 40px;
+  }
+
+  .slide {
+    padding: 30px;
+  }
+
+  .slider ul li {
+    width: 100%;
+  }
+
+  .slide img {
+    width: 60px;
+  }
+
+  .user-info {
+    font-size: 14px;
+  }
+}
+@media (max-width: 768px) {
+  .Reviews {
+    padding: 0 20px;
+    margin: 60px auto;
+  }
+
+  .slider ul {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .slider ul li {
+    width: 100%;
+    padding: 15px 0;
+  }
+
+  .slide {
+    padding: 25px;
+    text-align: center;
+  }
+
+  .user-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+  }
+
+  .slide img {
+    margin: 0 auto 10px;
+    width: 55px;
+  }
+
+  .next-btn,
+  .back-btn {
+    width: 40px;
+    padding: 10px;
+    top: auto;
+    bottom: -50px;
+    transform: none;
+  }
+
+  .back-btn {
+    left: 30%;
+  }
+
+  .next-btn {
+    right: 30%;
+  }
+}
+
+@media (max-width: 480px) {
+  .Reviews {
+    padding: 0 15px;
+  }
+
+  .slide {
+    padding: 20px;
+    font-size: 14px;
+  }
+
+  .slide img {
+    width: 50px;
+  }
+
+  .next-btn,
+  .back-btn {
+    width: 35px;
+    padding: 8px;
+    bottom: -40px;
+  }
+
+  .back-btn {
+    left: 25%;
+  }
+
+  .next-btn {
+    right: 25%;
+  }
+}

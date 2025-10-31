@@ -1,0 +1,164 @@
+[
+  {
+    "id": "1",
+    "title": "Blooming Beauty",
+    "category": "Flower Gardening",
+    "image": "/images/flower 1.jpg",
+    "summary": "Learn how to grow vibrant flowers that brighten up any space.",
+    "content": "Flower gardening is one of the most rewarding forms of gardening because it fills your environment with color, fragrance, and life. To start, choose a sunny spot with well-drained soil. Research which flowers grow best in your climate—annuals like marigolds and zinnias bloom all season, while perennials like roses and lilies return year after year. Water your flowers early in the morning to prevent evaporation and disease. Regular deadheading (removing faded blooms) encourages new flowers to grow. Add compost or organic fertilizer every few weeks to keep your plants nourished. With patience and care, your garden will become a living work of art.",
+    "date": "10-10-2025"
+  },
+  {
+    "id": "2",
+    "title": "Colorful Blossoms Guide",
+    "category": "Flower Gardening",
+    "image": "/images/flower 2.jpg",
+    "summary": "Discover how to mix flower types for beautiful garden combinations.",
+    "content": "Creating a colorful flower garden starts with understanding color harmony. Combine complementary colors, such as yellow and purple, to make your garden pop, or go for a soft pastel palette for a calm and relaxing effect. Layer plants by height—tall plants like sunflowers at the back, medium-sized blooms like dahlias in the middle, and low-growing flowers like petunias near the front. Use mulch around your plants to retain moisture and reduce weeds. Don’t forget to attract pollinators by planting nectar-rich flowers like lavender, daisies, and snapdragons. The more balanced your color and layout, the more stunning your garden will appear.",
+    "date": "10-11-2025"
+  },
+  {
+    "id": "3",
+    "title": "Gardening for All Seasons",
+    "category": "Flower Gardening",
+    "image": "/images/flower3.jpg",
+    "summary": "Tips for keeping your flower garden thriving through every season.",
+    "content": "A year-round flower garden requires planning for every season. In spring, plant bulbs such as tulips and daffodils that bloom early. During summer, focus on heat-tolerant plants like geraniums and marigolds. In autumn, mums and asters can add bursts of color, while evergreen shrubs maintain beauty during winter. Each season has unique soil and watering needs, so observe how weather changes affect your plants. Protect delicate flowers from frost with garden fabric or mulch. By rotating and caring for seasonal flowers, your garden can stay alive and colorful no matter the month.",
+    "date": "12-10-2025"
+  },
+  {
+    "id": "4",
+    "title": "Green Spaces with Style",
+    "category": "Landscape Gardening",
+    "image": "/images/land 1.jpg",
+    "summary": "Create beautiful outdoor designs that blend nature with creativity.",
+    "content": "Landscape gardening combines art and science to transform outdoor areas into functional, beautiful spaces. Start by designing a layout—think about pathways, plant placement, and focal points such as water features or sculptures. Choose plants that complement your environment, mixing trees, shrubs, and flowers for texture and variety. Balance is key—don't overcrowd spaces. Add seating areas or stone walkways to make the garden enjoyable. Regular maintenance like pruning, watering, and weeding keeps it in shape. A good landscape design reflects your personality and provides a peaceful escape for relaxation or family time.",
+    "date": "13-10-2025"
+  },
+  {
+    "id": "5",
+    "title": "Backyard Makeover Ideas",
+    "category": "Landscape Gardening",
+    "image": "/images/land 2.jpg",
+    "summary": "Inspire your backyard transformation with simple landscaping ideas.",
+    "content": "Transforming your backyard doesn't require a huge budget—just creativity and planning. Start by cleaning the space and identifying key zones for relaxation, planting, or entertainment. Use gravel paths or stepping stones to create structure. Add lighting to highlight plants or walkways at night. Small water features, like a fountain or pond, bring calmness and attract birds. Incorporate native plants to reduce maintenance and water use. Finally, add personal touches like benches, garden art, or hanging plants. With consistent upkeep, your backyard can become an inviting extension of your home.",
+    "date": "14-10-2025"
+  },
+  {
+    "id": "6",
+    "title": "Natural Harmony",
+    "category": "Landscape Gardening",
+    "image": "/images/land 3.jpg",
+    "summary": "Learn how to balance plants, rocks, and water for perfect harmony.",
+    "content": "In landscape gardening, harmony means creating a balanced connection between nature and design. Mix hardscape elements—like rocks and walkways—with softscape elements such as trees and flowers. Use symmetry to guide the eye naturally across your space. Water features add movement and sound, creating a peaceful atmosphere. Always consider sustainability by using native plants, drip irrigation, and organic mulch. The goal is to design a garden that looks natural and feels calm, blending seamlessly into its surroundings.",
+    "date": "15-10-2025"
+  },
+  {
+    "id": "7",
+    "title": "Grow Pure and Natural",
+    "category": "Organic Gardening",
+    "image": "/images/organic 1.jpg",
+    "summary": "Discover the secrets to growing food the natural way.",
+    "content": "Organic gardening avoids harmful chemicals and focuses on working with nature. Instead of synthetic fertilizers, use compost, manure, or organic plant food. Control pests with natural methods such as neem oil, garlic spray, or companion planting—where certain plants protect each other. Crop rotation helps maintain soil health by preventing nutrient depletion. Always test your soil and add natural amendments when necessary. Organic gardening not only produces healthier crops but also supports the environment by protecting pollinators and improving biodiversity.",
+    "date": "16-10-2025"
+  },
+  {
+    "id": "8",
+    "title": "Composting Made Easy",
+    "category": "Organic Gardening",
+    "image": "/images/organic 2.jpg",
+    "summary": "Turn your waste into rich compost for stronger plants.",
+    "content": "Composting is a simple process that transforms kitchen and garden waste into nutrient-rich soil. Combine 'greens' (fruit peels, grass clippings) and 'browns' (dry leaves, cardboard) in equal parts. Keep the compost pile moist and turn it weekly for airflow. Within a few months, you'll have dark, crumbly compost ready for use. Composting reduces landfill waste and enriches your garden soil naturally. It's one of the easiest and most impactful steps toward sustainable gardening.",
+    "date": "11-10-2025"
+  },
+  {
+    "id": "9",
+    "title": "Healthy Soil, Healthy Plants",
+    "category": "Organic Gardening",
+    "image": "/images/organic 3.jpg",
+    "summary": "Tips to keep your soil alive and rich in nutrients.",
+    "content": "Healthy soil is the foundation of every thriving garden. It contains living organisms like earthworms and microbes that help plants absorb nutrients. To maintain healthy soil, avoid chemical fertilizers that kill beneficial organisms. Instead, use organic compost, cover crops, and natural mulch. Rotate your crops each season to prevent nutrient loss and disease buildup. Test your soil's pH level to ensure it suits your plants' needs. Remember, when you take care of the soil, it takes care of your plants in return.",
+    "date": "18-10-2025"
+  },
+  {
+    "id": "10",
+    "title": "Small Space Gardening",
+    "category": "Container Gardening",
+    "image": "/images/con 1.jpg",
+    "summary": "Learn how to grow plants even in limited spaces.",
+    "content": "Container gardening allows anyone, even apartment dwellers, to enjoy plants. Use pots, buckets, or boxes with drainage holes to prevent root rot. Choose lightweight soil mixed with compost for healthy growth. Water frequently since containers dry out faster than ground soil. You can grow flowers, herbs, or vegetables depending on your space and sunlight. Arrange your containers creatively on shelves or balconies. Container gardening is flexible—you can move plants indoors during harsh weather and rearrange them to refresh your design anytime.",
+    "date": "29-10-2025"
+  },
+  {
+    "id": "11",
+    "title": "Creative Container Designs",
+    "category": "Container Gardening",
+    "image": "/images/con 2.jpg",
+    "summary": "Make your container garden stand out with creative designs.",
+    "content": "Creativity makes container gardening fun! Mix different pot shapes, colors, and sizes to add visual interest. Use recycled materials like old buckets, crates, or tires as eco-friendly planters. Group plants by water needs to simplify care. Add trailing plants like ivy to create layers and texture. Don't forget to feed your container plants with liquid organic fertilizer every few weeks. A well-arranged set of containers can transform a dull corner into a lively green oasis.",
+    "date": "25-10-2025"
+  },
+  {
+    "id": "12",
+    "title": "Portable Gardens",
+    "category": "Container Gardening",
+    "image": "/images/con 3.jpg",
+    "summary": "Flexible gardening ideas for homes and balconies.",
+    "content": "Portable gardens give flexibility to urban gardeners. Using lightweight containers and plant caddies, you can easily move plants to chase sunlight or protect them from harsh weather. Portable gardens are ideal for small homes, balconies, and schools. Choose plants that adapt well to frequent movement, such as herbs and succulents. This method also helps in experimenting with garden layouts without permanent changes.",
+    "date": "21-10-2025"
+  },
+  {
+    "id": "13",
+    "title": "Herbal Healing Garden",
+    "category": "Herb Gardening",
+    "image": "/images/herb 1.jpg",
+    "summary": "Discover how to grow herbs for health and cooking.",
+    "content": "Herb gardening is both practical and therapeutic. You can grow herbs like basil, mint, and lemongrass for cooking, medicine, or aroma. Most herbs prefer sunlight and well-drained soil. Regular pruning encourages new growth and prevents plants from becoming woody. Use organic fertilizers or compost tea to nourish your herbs. Growing your own herbs saves money and adds freshness to your kitchen while connecting you to nature every day.",
+    "date": "22-10-2025"
+  },
+  {
+    "id": "14",
+    "title": "Fragrant Herbs for Every Kitchen",
+    "category": "Herb Gardening",
+    "image": "/images/herb 2.jpeg",
+    "summary": "Add natural flavor and aroma to your meals with fresh herbs.",
+    "content": "A kitchen herb garden lets you add flavor to meals instantly. Start with easy-to-grow herbs like thyme, parsley, and cilantro. Keep them in pots near a window for easy access. Water lightly—most herbs dislike soggy soil. Dry or freeze excess herbs for later use. Growing kitchen herbs encourages healthy eating and adds an elegant touch to your home decor.",
+    "date": "23-10-2025"
+  },
+  {
+    "id": "15",
+    "title": "From Garden to Table",
+    "category": "Herb Gardening",
+    "image": "/images/herb 3.jpeg",
+    "summary": "Learn how to grow and cook with your own herbs.",
+    "content": "Fresh herbs can elevate any meal from ordinary to exceptional. After harvesting, rinse and dry your herbs properly. You can use them in soups, teas, sauces, or salads. Learn how to blend different herbs—like basil with oregano for pasta or mint with lemon balm for tea. Growing and cooking with herbs gives you full control over freshness, flavor, and nutrition while teaching you the value of sustainable living.",
+    "date": "24-10-2025"
+  },
+  {
+    "id": "16",
+    "title": "Fresh Veggie Patch",
+    "category": "Vegetable Gardening",
+    "image": "/images/veg 1.jpeg",
+    "summary": "Start your own vegetable garden with these simple steps.",
+    "content": "Vegetable gardening lets you grow your own fresh, healthy food right at home. Start small with easy crops like tomatoes, lettuce, and peppers. Pick a sunny spot and ensure your soil is rich in compost. Water consistently and watch for pests like aphids—use natural remedies instead of chemicals. Growing vegetables teaches patience and responsibility, and it’s an excellent way to understand where your food comes from.",
+    "date": "25-10-2025"
+  },
+  {
+    "id": "17",
+    "title": "Grow What You Eat",
+    "category": "Vegetable Gardening",
+    "image": "/images/veg 2.jpeg",
+    "summary": "Learn to cultivate the vegetables your family loves.",
+    "content": "Growing vegetables you love to eat is both practical and satisfying. Plan your garden according to your diet—if you eat salads often, grow spinach, carrots, and cucumbers. For stews and soups, try growing onions, tomatoes, and peppers. Maintain soil fertility by adding organic compost regularly. Encourage biodiversity by mixing vegetables with flowers that attract pollinators. The joy of harvesting what you planted yourself is unmatched.",
+    "date": "2-10-2025"
+  },
+  {
+    "id": "18",
+    "title": "Sustainable Veggie Garden",
+    "category": "Vegetable Gardening",
+    "image": "/images/veg 3.jpeg",
+    "summary": "Keep your garden eco-friendly and productive.",
+    "content": "A sustainable vegetable garden focuses on conserving resources while maximizing yield. Collect rainwater for irrigation, and reuse kitchen waste for composting. Practice crop rotation and intercropping to maintain soil fertility and reduce pests. Choose drought-resistant varieties if you live in dry areas. Gardening sustainably ensures long-term soil health and helps the planet while providing fresh, organic food for your table.",
+    "date": "17-10--2025"
+  }
+]

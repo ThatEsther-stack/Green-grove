@@ -1,0 +1,63 @@
+.achievements {
+  background-color: #3b653f; 
+  color: #fff;
+  padding: 60px 0;
+}
+
+.achievements-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.achievements-left h3 {
+  font-size: 18px;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.achievements-left h2 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.achievements-right {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.achievement-item {
+  text-align: center;
+}
+
+.achievement-item h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #f1c40f;
+}
+
+.achievement-item p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+
+@media (max-width: 768px) {
+  .achievements-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .achievements-right {
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+  }
+}
